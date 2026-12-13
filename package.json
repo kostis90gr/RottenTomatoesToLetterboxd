@@ -1,0 +1,13 @@
+{
+  "name": "rotten-tomatoes-to-letterboxd",
+  "version": "1.0.0",
+  "description": "Imports Rotten Tomatoes ratings and exports them to a .csv file, that can be imported in Letterboxd",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

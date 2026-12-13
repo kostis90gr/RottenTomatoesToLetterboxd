@@ -75,12 +75,13 @@ First, you need to retrieve the GET request used by Rotten Tomatoes to load your
 
 **Firefox:**
 
-<img width="1918" height="865" alt="guidewindows" src="https://github.com/user-attachments/assets/7502faed-9a51-42bb-bbd5-8839c72c8592" />
+<img width="1918" height="865" alt="guidewindows" src="https://github.com/user-attachments/assets/1560c87d-efd5-47ca-b410-dea4d89bfbb4" />
 <br/><br/>
 
 **Chromium:**
 
-<img width="1669" height="942" alt="Chrome DevTools Network Guide" src="https://github.com/user-attachments/assets/e423a5f3-967d-46b1-b9ec-db844727e6ce" />
+<img width="1669" height="942" alt="Chrome DevTools Network Guide" src="https://github.com/user-attachments/assets/8f4d1b70-bfd5-426f-81c3-a762510dca29" />
+
 
 ### 2. Run the script
 
